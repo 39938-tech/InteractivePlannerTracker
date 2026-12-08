@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Study Planner</h1>
+            <p>Plan. Track. Achieve.</p>
+        </header>
+
+        <section class="add-section">
+
+            <h2>Add a New Task</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskName"
+                    placeholder="Task Name"
+                    required
+                >
+
+                <select id="taskClass" required>
+                    <option value="">Choose Class</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="English">English</option>
+                    <option value="Science">Science</option>
+                    <option value="History">History</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <select id="taskPriority" required>
+                    <option value="">Choose Priority</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <button type="submit" id="addButton">
+                    + Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="progress-section">
+
+            <h2>My Progress</h2>
+
+            <div class="progress-info">
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <span id="progressPercent">0%</span>
+
+            </div>
+
+            <p id="progressText">0 of 0 tasks completed</p>
+
+        </section>
+
+        <section class="filter-section">
+
+            <button class="filter-button active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-button" data-filter="completed">
+                Completed
+            </button>
+
+            <button class="filter-button" data-filter="incomplete">
+                Not Complete
+            </button>
+
+        </section>
+
+        <section class="tasks-section">
+
+            <h2>My Assignments</h2>
+
+            <div id="taskContainer">
+
+                <!-- JavaScript works in here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
